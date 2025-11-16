@@ -1,0 +1,21 @@
+Dev{'выполнить для запуска локального сервера' : 'python manage.py runserver';
+}
+Prod{
+'выполнить перед выгрузкой на сервер : 'python manage.py collectstatic';
+
+}
+DB{
+	'';
+	'user' : 'superadm';
+	'password' : '8rakhrr95';
+	'созданный суперпользователь для БД';
+	'user' : 'rrradm';
+	'password' : '250mat27';
+	
+}
+
+DBmigrate{
+	'сгенерировать файл новой миграции' : 'python manage.py makemigrations';
+	'применить изменения по скрипту' : 'python manage.py migrate';
+	
+}
